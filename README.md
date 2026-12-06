@@ -11,6 +11,11 @@ A mobile-first web app that matches weaning recipes to the ingredients you alrea
 - **Recipe view:** 0.5× / 1× / 2× / 3× batch scaler and an ingredient checklist.
 - **Cook mode:** one step per screen, screen stays awake, one-tap timers.
 - **Shopping list:** add missing ingredients from any recipe.
+- **Weekly plan:** add recipes to days of the week and build one shopping list of what is missing.
+- **Allergen introduction log and foods tried:** record when each allergen was first tried and note any reaction.
+- **Metric / US units**, **light / dark / auto theme** and an adjustable **text size**.
+- **Backup and restore:** export your data to a file and import it on another device.
+- **Report an issue** link on every recipe, plus built-in How to use, Privacy and Terms.
 - **Works offline** as an installable app (PWA). No accounts, no tracking; everything is stored in your browser.
 
 ## Files
