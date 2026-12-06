@@ -12,7 +12,7 @@
 - **Pantry matching:** water, "baby's usual milk", and "stock or water" are always assumed. 8 recipes accept alternatives (e.g. cod *or* salmon, butter *or* olive oil, tomato purée *or* canned tomatoes).
 - **False alarms ignored:** coconut milk and almond flour are not dairy/gluten.
 
-## Still needs a human check against the book
+## Still needs check against the book
 - All allergen and pork tags are hand-entered. This audit catches keyword mismatches, not hidden ingredients (stock, curry powder, store-bought pesto, biscuits).
 - The allergen list has a single `Nuts` tag covering both peanuts and tree nuts. Consider splitting `Peanut`. Shellfish, celery and mustard are not tracked.
 - Portion counts and quantities were not verified against the printed book.
