@@ -7,14 +7,16 @@ A mobile-first web app that matches weaning recipes to the ingredients you alrea
 ## Features
 - **Pantry matcher:** tap ingredients, no quantities needed. Recipes show "Ready to cook" or what you're missing. Water and baby's usual milk are always assumed.
 - **Baby profile:** enter a date of birth to filter recipes by weaning stage automatically.
-- **Filters:** stage, meal type, allergen exclusions, pork-free, freezer-friendly, saved recipes.
+- **Filters:** stage, meal type, allergen exclusions (including celery), pork-free, halal-friendly (also excludes alcohol), freezer-friendly, saved recipes.
+- **Use-soon stars:** star a pantry item and recipes that use it rank higher among equally cookable recipes.
+- **Safety and label check** on every recipe: choking-risk cuts, honey, added sugar, salt-free stock, labels to check, and alcohol-based vanilla.
 - **Recipe view:** 0.5× / 1× / 2× / 3× batch scaler and an ingredient checklist.
 - **Cook mode:** one step per screen, screen stays awake, one-tap timers.
 - **Shopping list:** add missing ingredients from any recipe.
 - **Weekly plan:** add recipes to days of the week and build one shopping list of what is missing.
 - **Allergen introduction log and foods tried:** record when each allergen was first tried and note any reaction.
 - **Metric / US units**, **light / dark / auto theme** and an adjustable **text size**.
-- **Backup and restore:** export your data to a file and import it on another device.
+- **Backup and restore:** export your data to a file and import it on another device. A reminder shows when the last backup is over 30 days old.
 - **Report an issue** link on every recipe, plus built-in How to use, Privacy and Terms.
 - **Works offline** as an installable app (PWA). No accounts, no tracking; everything is stored in your browser.
 

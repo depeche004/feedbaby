@@ -1,5 +1,7 @@
 # Data audit — Feeding Your Baby Day by Day (108 recipes)
 
+_Last updated 7 Dec 2026._
+
 ## Checked automatically
 - Every ingredient list was scanned for dairy, egg, fish, gluten, nut, soy and sesame keywords and compared with each recipe's `allergens` tag.
 - Every ingredient list was scanned for pork products and compared with `hasPork` (0 mismatches).
@@ -12,9 +14,20 @@
 - **Pantry matching:** water, "baby's usual milk", and "stock or water" are always assumed. 8 recipes accept alternatives (e.g. cod *or* salmon, butter *or* olive oil, tomato purée *or* canned tomatoes).
 - **False alarms ignored:** coconut milk and almond flour are not dairy/gluten.
 
+## Quantity check against the book text (7 Dec 2026)
+301 ingredient quantities were compared with a separate extraction of the book. 287 agree. These 10 differ or are uncertain and should be checked against the printed page (the book's two-column layout makes the text extraction ambiguous, so the site may be right):
+- Broccoli, Cauliflower and Sweet Potato purées (Stage 1): water or milk amount (site ⅓ / ¼ / ¼ cup; extraction gives ½ / ⅓ / ½ cup).
+- Cauliflower, Cheese & Potato: milk (site ⅓ cup, extraction ¼ cup). Cod, Pea & Potato Mash: milk (same difference).
+- Salmon & Sweet Potato Purée and Butterbean & Sweet Potato Purée: water or milk (site ⅓ cup; extraction ½ / ¼ cup).
+- Salmon & Sweet Potato Oat Cakes: Greek yogurt (site ⅓ cup, extraction ½ cup, both 75 g).
+- Yummy Veggie Sauce with Pasta: grated Cheddar (site 3 tbsp, extraction 1 tbsp).
+- Mini Beef Meatballs: onions (site 1½ small, extraction 1 small).
+- Ranges (e.g. "1–2 tbsp") are stored as their midpoint (1½). The Creamy Coconut Vegetable Korma potatoes now show "(3–4)".
+- Metric figures for cup and spoon measures are conversions, not printed in the US edition.
+
 ## Still needs a human check against the book
 - All allergen and pork tags are hand-entered. This audit catches keyword mismatches, not hidden ingredients (stock, curry powder, store-bought pesto, biscuits).
-- The allergen list has a single `Nuts` tag covering both peanuts and tree nuts. Consider splitting `Peanut`. Shellfish, celery and mustard are not tracked.
+- Peanut and tree nuts are separate tags. Celery is now tracked (1 recipe). Shellfish and mustard appear in no recipe, so they are not tracked.
 - Portion counts and quantities were not verified against the printed book.
 - This is a personal kitchen tool, not medical advice. Always confirm with your pediatrician.
 
@@ -26,3 +39,4 @@ Descriptions, method steps, serving, storage and variation notes are being rewri
 - Batch 4: 12 more (Stage 2: Bircher muesli to sausage & apple balls), 56 of 108 in total. Temperatures, times and sizes machine-checked.
 - Batch 5: 12 more (Stage 2: roasted veg dip to Normandy pork), 68 of 108 in total.
 - Batch 6: 12 more (Stage 2: pork & pineapple to veggie pasta), 80 of 108 in total.
+- Batch 7: the last 28 (rest of Stage 2 and all remaining Stage 3), **108 of 108 done**. Every number in the method, storage, serving and variation text (times, temperatures, sizes, quantities) was machine-checked against the previous wording with 0 differences.
